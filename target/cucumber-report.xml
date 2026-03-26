@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="146.657" tests="7" skipped="0" failures="2" errors="0">
+<testcase classname="Login functionality" name="Login attempts with different credentials - Example #1.1" time="16.368">
+<system-out><![CDATA[
+Given User is on the login page.............................................passed
+When User enters username "admin" and password"admin123"....................passed
+Then User should see the message "Login successful".........................passed
+]]></system-out>
+</testcase>
+<testcase classname="Login functionality" name="Login attempts with different credentials - Example #1.2" time="20.594">
+<failure type="org.openqa.selenium.TimeoutException" message="Expected condition failed: waiting for visibility of element located by By.xpath: //h6[text()='Dashboard'] (tried for 10 second(s) with 500 milliseconds interval)
+Build info: version: '4.18.1', revision: 'b1d3319b48'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.154, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\ASUS\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50586}, goog:processID: 22292, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50586/devtoo..., se:cdpVersion: 146.0.7680.154, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 90322275dbdf8368554b6f73419e4344">
+<![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.xpath: //h6[text()='Dashboard'] (tried for 10 second(s) with 500 milliseconds interval)
+Build info: version: '4.18.1', revision: 'b1d3319b48'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.154, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\ASUS\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50586}, goog:processID: 22292, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50586/devtoo..., se:cdpVersion: 146.0.7680.154, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 90322275dbdf8368554b6f73419e4344
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at stepDefinitions.ScenarioOutline.userShouldSeeTheMessage(ScenarioOutline.java:44)
+	at ✽.User should see the message "Invalid credentials"(file:///D:/BDD%20Cucumber/CucumberPractice/src/test/resources/featureFiles/ScenarioExample.feature:8)
+]]>
+</failure>
+<system-out><![CDATA[
+Given User is on the login page.............................................passed
+When User enters username "user1" and password"pass123".....................passed
+Then User should see the message "Invalid credentials"......................failed
+]]></system-out>
+</testcase>
+<testcase classname="Login functionality" name="Login with multiple credentials - Example #1.1" time="25.55">
+<system-out><![CDATA[
+Given User opens a OrangeHRM webapplication.................................passed
+When User enter username "Admin" and password "admin123"....................passed
+Then User should see "Dashboard"............................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Login functionality" name="Login with multiple credentials - Example #1.2" time="25.718">
+<failure type="java.lang.AssertionError" message="Expected error message but it wasn't displayed: Expected condition failed: waiting for visibility of element located by By.xpath: //p[text()='Invalid credentials'] (tried for 10 second(s) with 500 milliseconds interval)
+Build info: version: '4.18.1', revision: 'b1d3319b48'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.154, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\ASUS\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50680}, goog:processID: 3276, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50680/devtoo..., se:cdpVersion: 146.0.7680.154, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 8397c9ea544544596c78e898a3bb02a4">
+<![CDATA[java.lang.AssertionError: Expected error message but it wasn't displayed: Expected condition failed: waiting for visibility of element located by By.xpath: //p[text()='Invalid credentials'] (tried for 10 second(s) with 500 milliseconds interval)
+Build info: version: '4.18.1', revision: 'b1d3319b48'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.154, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\ASUS\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50680}, goog:processID: 3276, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50680/devtoo..., se:cdpVersion: 146.0.7680.154, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 8397c9ea544544596c78e898a3bb02a4
+	at stepDefinitions.OrangeHEMStep.userShouldSee(OrangeHEMStep.java:134)
+	at ✽.User should see "Invalid credentials"(file:///D:/BDD%20Cucumber/CucumberPractice/src/test/resources/featureFiles/login.feature:17)
+]]>
+</failure>
+<system-out><![CDATA[
+Given User opens a OrangeHRM webapplication.................................passed
+When User enter username "admin" and password "admin123"....................passed
+Then User should see "Invalid credentials"..................................failed
+]]></system-out>
+</testcase>
+<testcase classname="Login functionality" name="Login with multiple credentials - Example #1.3" time="14.316">
+<system-out><![CDATA[
+Given User opens a OrangeHRM webapplication.................................passed
+When User enter username "Admin" and password "wrongpass"...................passed
+Then User should see "Invalid credentials"..................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Login functionality" name="Login with multiple credentials - Example #1.4" time="9.119">
+<system-out><![CDATA[
+Given User opens a OrangeHRM webapplication.................................passed
+When User enter username "WrongUser" and password "admin123"................passed
+Then User should see "Invalid credentials"..................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Login functionality" name="Login with multiple credentials - Example #1.5" time="34.682">
+<system-out><![CDATA[
+Given User opens a OrangeHRM webapplication.................................passed
+When User enter username "Admin" and password "admin@123"...................passed
+Then User should see "Invalid credentials"..................................passed
+]]></system-out>
+</testcase>
+</testsuite>
